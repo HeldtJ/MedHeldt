@@ -2,13 +2,13 @@
 
 Este guia reúne as instruções para instalar o **MedHeldt** na tela inicial do celular (Android e iPhone), usar as plataformas sem internet, entender onde o progresso é salvo e fazer cópias de segurança.
 
-Acesse pelo endereço oficial: `https://heldtj.github.io/Platform/`
+Acesse pelo endereço oficial: `https://heldtj.github.io/MedHeldt/`
 
 ---
 
 ## 1. Instalação no Android (Chrome ou Edge)
 
-1. Abra `https://heldtj.github.io/Platform/` no **Google Chrome** ou no **Microsoft Edge**.
+1. Abra `https://heldtj.github.io/MedHeldt/` no **Google Chrome** ou no **Microsoft Edge**.
 2. Se aparecer o botão **Instalar aplicativo** na página inicial (ou no guia de instalação), toque nele e confirme.
 3. Caso o botão não apareça automaticamente, toque no menu do navegador (três pontos no canto superior direito), escolha **Instalar aplicativo** (ou **Adicionar à tela inicial**) e confirme em **Instalar**.
 
@@ -18,7 +18,7 @@ Acesse pelo endereço oficial: `https://heldtj.github.io/Platform/`
 
 ## 2. Instalação no iPhone e iPad (Safari)
 
-1. Abra `https://heldtj.github.io/Platform/` diretamente no **Safari** (se você clicou no link pelo WhatsApp ou por outro aplicativo, toque primeiro no ícone do Safari para sair do navegador interno).
+1. Abra `https://heldtj.github.io/MedHeldt/` diretamente no **Safari** (se você clicou no link pelo WhatsApp ou por outro aplicativo, toque primeiro no ícone do Safari para sair do navegador interno).
 2. Toque no botão **Compartilhar** (ícone de quadrado com uma seta para cima).
 3. Role as opções e toque em **Adicionar à Tela de Início**.
 4. Confirme o nome **MedHeldt** e toque em **Adicionar**.

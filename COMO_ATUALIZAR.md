@@ -94,4 +94,4 @@ O arquivo `sw.js` gerencia o cache offline do aplicativo com duas áreas separad
 
 1. Rode `python tools/atualizar_catalogo.py` e verifique se não há erros nem arquivos `.html` esquecidos fora de `plataformas.json`.
 2. Confira `git status` para garantir que `plataformas.json`, `catalogo.json` e os arquivos novos ou alterados estão corretos.
-3. Faça o commit e envie para a ramificação `main`. Após alguns minutos, o GitHub Pages publicará a atualização em `https://heldtj.github.io/Platform/`.
+3. Faça o commit e envie para a ramificação `main`. Após alguns minutos, o GitHub Pages publicará a atualização em `https://heldtj.github.io/MedHeldt/`.
