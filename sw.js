@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const CORE_CACHE = 'medheldt-core-' + CACHE_VERSION;
 const PLAT_CACHE = 'medheldt-plataformas-' + CACHE_VERSION;
 
@@ -148,7 +148,7 @@ self.addEventListener('activate', (event) => {
     const keys = await caches.keys();
     await Promise.all(
       keys
-        .filter((k) => k !== CORE_CACHE && k !== PLAT_CACHE)
+        .filter((k) => (k.startsWith('medheldt-') || k.startsWith('projeto-heldt-')) && k !== CORE_CACHE && k !== PLAT_CACHE)
         .map((k) => caches.delete(k))
     );
     await self.clients.claim();
