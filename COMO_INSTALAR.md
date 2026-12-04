@@ -60,10 +60,10 @@ Quando quiser trocar de celular, limpar o navegador ou transferir o que você j�
 
 ## 5. Como voltar ao Início dentro do aplicativo
 
-As plataformas atuais não possuem uma barra fixa própria para retornar à lista inicial. Quando estiver dentro de uma matéria no aplicativo instalado:
+Todas as plataformas possuem um botão discreto com o **ícone do MedHeldt** no canto superior esquerdo do cabeçalho. Quando estiver dentro de uma matéria no aplicativo instalado:
 
-- **No Android:** utilize o botão ou gesto **Voltar** do aparelho até retornar ao **Início**, ou feche e toque novamente no ícone **MedHeldt**.
-- **No iPhone:** deslize o dedo a partir da **borda esquerda da tela** para a direita (gesto de retorno do sistema), ou feche o aplicativo e abra novamente pelo ícone da Tela de Início.
+- **Forma mais rápida:** toque diretamente no **ícone do MedHeldt** no canto superior esquerdo do cabeçalho para voltar ao **Início**.
+- **Alternativa pelo sistema:** no Android, utilize o botão ou gesto **Voltar** do aparelho; no iPhone, deslize o dedo a partir da **borda esquerda da tela** para a direita (ou reabra o ícone **MedHeldt** na Tela de Início).
 
 ---
 

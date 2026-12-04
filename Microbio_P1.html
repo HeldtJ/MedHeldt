@@ -93,6 +93,12 @@
       margin-bottom: 0.5rem;
     }
   </style>
+<style id="medheldt-home-style">
+.medheldt-home-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;min-width:36px;min-height:36px;padding:3px;border-radius:10px;border:1px solid rgba(128,128,128,.3);background:#ffffff;box-sizing:border-box;flex-shrink:0;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.medheldt-home-btn:hover,.medheldt-home-btn:focus-visible{transform:translateY(-1px);border-color:#2457c5;box-shadow:0 2px 8px rgba(0,0,0,.16);outline:2px solid #2457c5;outline-offset:2px}
+.medheldt-home-btn img{width:100%;height:100%;display:block;border-radius:7px;object-fit:contain}
+@media print{.medheldt-home-btn{display:none!important}}
+</style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col selection:bg-emerald-500 selection:text-white">
 
@@ -107,6 +113,7 @@
         <button onclick="toggleSidebar()" class="lg:hidden p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
+        <a class="medheldt-home-btn" href="./index.html" aria-label="Voltar ao Início do MedHeldt" title="Voltar ao Início do MedHeldt"><img src="./icons/icon-192.png" alt="" width="30" height="30"></a>
         <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-emerald-500 to-teal-600 flex items-center justify-center font-bold text-white shadow-sm flex-shrink-0 text-base">
           🧫
         </div>

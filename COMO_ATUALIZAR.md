@@ -19,7 +19,8 @@ O catálogo da página inicial não depende da API do GitHub e não lê pastas d
 ### Passo 1: Salvar o arquivo no repositório
 
 1. Coloque o arquivo `.html` revisado na raiz do repositório (ou em uma subpasta organizada, se desejar, mantendo o mesmo caminho em `plataformas.json`).
-2. **Atenção às letras maiúsculas e minúsculas:** o servidor do GitHub Pages diferencia maiúsculas de minúsculas. Se o arquivo se chama `Neuroanatomia_Prova_1.html`, use exatamente essa grafia no catálogo.
+2. **Botão discreto de retorno ao Início:** certifique-se de que o cabeçalho da nova plataforma inclui o botão discreto com o ícone do MedHeldt (`<a class="medheldt-home-btn" href="./index.html" aria-label="Voltar ao Início do MedHeldt" title="Voltar ao Início do MedHeldt"><img src="./icons/icon-192.png" alt="" width="30" height="30"></a>`, sem `target="_blank"`).
+3. **Atenção às letras maiúsculas e minúsculas:** o servidor do GitHub Pages diferencia maiúsculas de minúsculas. Se o arquivo se chama `Neuroanatomia_Prova_1.html`, use exatamente essa grafia no catálogo.
 
 ### Passo 2: Editar `plataformas.json`
 

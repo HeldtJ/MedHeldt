@@ -472,6 +472,12 @@ dialog.lightbox[open] { display: flex; flex-direction: column; gap: .6rem; }
 }
 
 </style>
+<style id="medheldt-home-style">
+.medheldt-home-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;min-width:36px;min-height:36px;padding:3px;border-radius:10px;border:1px solid rgba(128,128,128,.3);background:#ffffff;box-sizing:border-box;flex-shrink:0;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.medheldt-home-btn:hover,.medheldt-home-btn:focus-visible{transform:translateY(-1px);border-color:#2457c5;box-shadow:0 2px 8px rgba(0,0,0,.16);outline:2px solid #2457c5;outline-offset:2px}
+.medheldt-home-btn img{width:100%;height:100%;display:block;border-radius:7px;object-fit:contain}
+@media print{.medheldt-home-btn{display:none!important}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -508,6 +514,7 @@ dialog.lightbox[open] { display: flex; flex-direction: column; gap: .6rem; }
 
 <header class="topo">
   <button id="btn-menu" class="ib" type="button" aria-label="Abrir o menu" aria-controls="lateral" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  <a class="medheldt-home-btn" href="./index.html" aria-label="Voltar ao Início do MedHeldt" title="Voltar ao Início do MedHeldt"><img src="./icons/icon-192.png" alt="" width="30" height="30"></a>
   <a class="marca" href="#/" style="text-decoration:none;color:inherit"><b id="marca-t"></b><span id="marca-s"></span></a>
   <button id="btn-busca" class="ib" type="button" aria-label="Buscar"><svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg></button>
   <div class="busca" role="search">
