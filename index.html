@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f6f2">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="MedHeldt — Plataformas interativas de estudo de medicina para acesso rápido e estudo sem internet.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="MedHeldt">
+<title>MedHeldt — Início</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+<link rel="icon" href="./favicon.ico">
+<script>
+(function () {
+  var t = null;
+  try {
+    var s = JSON.parse(localStorage.getItem('medheldt_inicio_v1') || 'null');
+    if (s && (s.tema === 'dark' || s.tema === 'light')) t = s.tema;
+  } catch (e) { }
+  if (!t) {
+    try {
+      t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch (e) {
+      t = 'light';
+    }
+  }
+  document.documentElement.setAttribute('data-theme', t);
+  var meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', t === 'dark' ? '#0f1218' : '#f7f6f2');
+})();
+</script>
+<style>
+:root {
+  --bg: #f7f6f2;
+  --surf: #ffffff;
+  --surf2: #f1efe9;
+  --tx: #1b1f27;
+  --mu: #5b6472;
+  --bd: #e3e0d8;
+  --bd2: #edeae3;
+  --ok: #1b7a43;
+  --no: #b4322b;
+  --warn: #9a5b00;
+  --h-azul: #2457c5;
+  --h-verde: #1f7a4d;
+  --h-violeta: #6a3fc2;
+  --h-vinho: #9b2447;
+  --h-ambar: #a65f00;
+  --h-teal: #0f766e;
+  --ac: var(--h-azul);
+  --on-ac: #ffffff;
+  --sombra: 0 1px 2px rgba(20, 24, 32, .06), 0 4px 16px rgba(20, 24, 32, .06);
+  --ac-soft: color-mix(in srgb, var(--ac) 11%, var(--surf));
+  --ok-soft: color-mix(in srgb, var(--ok) 11%, var(--surf));
+  --no-soft: color-mix(in srgb, var(--no) 10%, var(--surf));
+  --warn-soft: color-mix(in srgb, var(--warn) 12%, var(--surf));
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --topo-h: 56px;
+  --raio: 14px;
+  color-scheme: light;
+}
+[data-theme='dark'] {
+  --bg: #0f1218;
+  --surf: #171b23;
+  --surf2: #1e232d;
+  --tx: #e8eaee;
+  --mu: #a2abba;
+  --bd: #2a303b;
+  --bd2: #232933;
+  --ok: #5fd08f;
+  --no: #ff8d86;
+  --warn: #f2b24a;
+  --h-azul: #7aa2ff;
+  --h-verde: #5fcf98;
+  --h-violeta: #b79aff;
+  --h-vinho: #f08aa8;
+  --h-ambar: #f2b24a;
+  --h-teal: #4fd1c5;
+  --on-ac: #0b0e14;
+  --sombra: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .3);
+  --ac-soft: color-mix(in srgb, var(--ac) 14%, var(--surf));
+  --ok-soft: color-mix(in srgb, var(--ok) 14%, var(--surf));
+  --no-soft: color-mix(in srgb, var(--no) 14%, var(--surf));
+  --warn-soft: color-mix(in srgb, var(--warn) 14%, var(--surf));
+  color-scheme: dark;
+}
+.cor-0 { --tc: var(--h-azul); }
+.cor-1 { --tc: var(--h-verde); }
+.cor-2 { --tc: var(--h-violeta); }
+.cor-3 { --tc: var(--h-vinho); }
+.cor-4 { --tc: var(--h-ambar); }
+.cor-5 { --tc: var(--h-teal); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--topo-h) + 12px); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--tx);
+  font: 1rem/1.65 var(--sans);
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3 {
+  font-family: var(--serif);
+  line-height: 1.25;
+  margin: 0;
+  letter-spacing: -.01em;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(1.65rem, 5.5vw, 2.35rem); }
+h2 { font-size: clamp(1.25rem, 4vw, 1.55rem); }
+p { margin: 0 0 .9rem; }
+a { color: var(--ac); }
+:focus-visible { outline: 3px solid var(--ac); outline-offset: 2px; border-radius: 6px; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+[hidden] { display: none !important; }
+.ic {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pular {
+  position: absolute;
+  left: .5rem;
+  top: -4rem;
+  background: var(--ac);
+  color: var(--on-ac);
+  padding: .6rem 1rem;
+  border-radius: 8px;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 600;
+}
+.pular:focus { top: .5rem; }
+
+/* ---------- Topo ---------- */
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  min-height: calc(var(--topo-h) + env(safe-area-inset-top));
+  padding: env(safe-area-inset-top) max(.5rem, env(safe-area-inset-right)) 0 max(.5rem, env(safe-area-inset-left));
+  background: var(--surf);
+  border-bottom: 1px solid var(--bd);
+}
+.ib {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 .5rem;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  color: var(--tx);
+  cursor: pointer;
+  text-decoration: none;
+  font: 600 .9rem/1 var(--sans);
+  gap: .4rem;
+}
+.ib:hover { background: var(--surf2); }
+.ib .ic { width: 1.35rem; height: 1.35rem; }
+.ib-rotulo { display: none; }
+.marca {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .2rem .25rem;
+  text-decoration: none;
+  color: inherit;
+}
+.marca-img {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 9px;
+  border: 1px solid var(--bd);
+  background: #ffffff;
+  object-fit: contain;
+}
+.marca-txt {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.2;
+}
+.marca b {
+  display: block;
+  font: 700 1.02rem/1.2 var(--serif);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.marca span {
+  display: block;
+  font-size: .76rem;
+  color: var(--mu);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ic-sol { display: none; }
+[data-theme='dark'] .ic-sol { display: block; }
+[data-theme='dark'] .ic-lua { display: none; }
+
+.busca {
+  position: relative;
+  display: none;
+  flex: 1 1 100%;
+  order: 9;
+  padding: 0 .25rem .6rem;
+}
+.com-busca .busca { display: block; }
+.busca > .ic {
+  position: absolute;
+  left: 1rem;
+  top: 13px;
+  color: var(--mu);
+  pointer-events: none;
+  width: 1.15rem;
+  height: 1.15rem;
+}
+.busca input { padding-left: 2.5rem; }
+
+/* ---------- Botões e campos ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 44px;
+  padding: .55rem 1.05rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--ac);
+  background: var(--surf);
+  color: var(--ac);
+  font: 600 .95rem/1.2 var(--sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s, transform .05s;
+}
+.btn:hover { background: var(--ac-soft); }
+.btn:active { transform: translateY(1px); }
+.btn.primario { background: var(--ac); color: var(--on-ac); }
+.btn.primario:hover { background: color-mix(in srgb, var(--ac) 88%, #000); }
+.btn.fantasma { border-color: var(--bd); color: var(--tx); background: var(--surf); }
+.btn.fantasma:hover { background: var(--surf2); border-color: var(--mu); }
+.btn.grande { min-height: 48px; padding: .7rem 1.3rem; font-size: 1rem; }
+.btn[aria-pressed='true'].fantasma {
+  border-color: var(--ac);
+  color: var(--ac);
+  background: var(--ac-soft);
+}
+.campo {
+  width: 100%;
+  min-height: 44px;
+  padding: .55rem .8rem;
+  border: 1.5px solid var(--bd);
+  border-radius: 12px;
+  background: var(--surf);
+  color: var(--tx);
+  font: inherit;
+  font-size: 1rem;
+}
+.campo:focus { border-color: var(--ac); outline: none; }
+.campo:focus-visible { outline: 3px solid var(--ac); outline-offset: 2px; }
+.linha-botoes { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0 0; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: .15rem .6rem;
+  border-radius: 99px;
+  background: var(--surf2);
+  color: var(--mu);
+  font-size: .78rem;
+  font-weight: 600;
+  line-height: 1.5;
+  border: 1px solid var(--bd);
+}
+.chip-origem { background: var(--ac-soft); color: var(--ac); border-color: transparent; }
+.chip-novidade { background: var(--ok-soft); color: var(--ok); border-color: transparent; font-weight: 700; }
+
+/* ---------- Conteúdo principal ---------- */
+#principal {
+  display: block;
+  padding: 1rem max(.9rem, env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) max(.9rem, env(safe-area-inset-left));
+  outline: none;
+  min-height: calc(100vh - var(--topo-h));
+}
+.pagina { max-width: 920px; margin: 0 auto; }
+
+.aviso-atualizacao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem 1rem;
+  padding: .85rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: var(--raio);
+  background: var(--ac-soft);
+  border: 1.5px solid var(--ac);
+}
+.aviso-txt { min-width: 0; flex: 1 1 220px; }
+.aviso-txt strong { display: block; font-size: 1rem; }
+.aviso-txt span { display: block; font-size: .9rem; color: var(--mu); }
+.aviso-acoes { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.35rem 1.2rem;
+  border-radius: 20px;
+  background: linear-gradient(140deg, var(--ac-soft), var(--surf) 72%);
+  border: 1px solid var(--bd);
+  margin-bottom: 1.15rem;
+}
+.hero-cabeca {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.hero-emblema {
+  width: 84px;
+  height: auto;
+  flex: none;
+  border-radius: 16px;
+  border: 1px solid var(--bd);
+  background: #ffffff;
+  box-shadow: var(--sombra);
+}
+.hero-texto { min-width: 0; flex: 1; }
+.sobre {
+  margin: 0 0 .25rem;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ac);
+}
+.hero h1 { margin-bottom: .35rem; }
+.resumo { color: var(--mu); font-size: 1rem; margin: 0; }
+
+/* ---------- Filtros ---------- */
+.painel-filtros {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  margin-bottom: 1rem;
+}
+.modulos-grupo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.barra-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  align-items: center;
+}
+.barra-filtros .campo { flex: 1 1 210px; width: auto; min-width: 0; }
+.status-catalogo {
+  font-size: .9rem;
+  color: var(--mu);
+  margin: 0 0 .75rem;
+}
+
+/* ---------- Grade de plataformas ---------- */
+.grupo-modulo { margin-top: 1.35rem; }
+.grupo-modulo:first-child { margin-top: .25rem; }
+.titulo-secao {
+  font-size: 1.28rem;
+  margin: 0 0 .75rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+.titulo-secao-cont { font: 600 .86rem var(--sans); color: var(--mu); }
+.grade-topicos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: .8rem;
+}
+.topico-cartao {
+  display: flex;
+  flex-direction: column;
+  gap: .55rem;
+  padding: 1rem 1.05rem;
+  border-radius: var(--raio);
+  background: var(--surf);
+  border: 1px solid var(--bd);
+  border-top: 3px solid var(--tc);
+  color: var(--tx);
+  text-decoration: none;
+  transition: box-shadow .15s, border-color .15s;
+}
+.topico-cartao:hover { box-shadow: var(--sombra); border-color: var(--tc); }
+.tc-topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.tc-tit { font: 650 1.06rem/1.3 var(--serif); min-width: 0; }
+.tc-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+.tc-res { font-size: .9rem; color: var(--mu); line-height: 1.45; }
+.tc-info {
+  margin-top: auto;
+  padding-top: .45rem;
+  border-top: 1px solid var(--bd2);
+  font-size: .8rem;
+  color: var(--mu);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .6rem;
+}
+
+.vazio-caixa {
+  text-align: center;
+  padding: 2rem 1.1rem;
+  border: 1.5px dashed var(--bd);
+  border-radius: var(--raio);
+  background: var(--surf);
+  margin-top: 1rem;
+}
+.vazio-caixa p { color: var(--mu); margin-bottom: 1rem; }
+.erro-caixa {
+  padding: 1.1rem 1.2rem;
+  border-radius: var(--raio);
+  border: 1.5px solid var(--no);
+  background: var(--no-soft);
+  margin-top: 1rem;
+}
+
+.nota-rodape {
+  margin-top: 2.25rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--bd);
+  font-size: .88rem;
+  color: var(--mu);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem 1.25rem;
+}
+.nota-rodape-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem 1rem;
+}
+.nota-rodape a {
+  color: var(--ac);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (min-width: 640px) {
+  .hero { padding: 1.6rem 1.55rem; }
+  .hero-emblema { width: 104px; }
+}
+@media (min-width: 720px) {
+  .topo { flex-wrap: nowrap; padding: env(safe-area-inset-top) max(.9rem, env(safe-area-inset-right)) 0 max(.9rem, env(safe-area-inset-left)); gap: .5rem; }
+  .marca { flex: 0 1 auto; max-width: 42%; }
+  .busca { display: block; order: 0; flex: 0 1 340px; padding: 0; margin-left: auto; }
+  .busca > .ic { top: 13px; }
+  #btn-busca { display: none; }
+  .ib-rotulo { display: inline; }
+  #principal { padding: 1.5rem max(1.5rem, env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(1.5rem, env(safe-area-inset-left)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-lua" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-baixar" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+  <symbol id="i-livro" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5v-17"/><path d="M9 7h7"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<a class="pular" href="#principal" onclick="document.getElementById('principal').focus();return false;">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="./index.html">
+    <img class="marca-img" src="./icons/icon-192.png" alt="" width="34" height="34">
+    <span class="marca-txt">
+      <b>MedHeldt</b>
+      <span>Início · Plataformas de Medicina</span>
+    </span>
+  </a>
+  <button id="btn-busca" class="ib" type="button" aria-label="Buscar plataformas" aria-expanded="false">
+    <svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg>
+  </button>
+  <div class="busca" role="search">
+    <svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg>
+    <input id="busca-q" class="campo" type="search" placeholder="Buscar por título ou disciplina" aria-label="Buscar por título ou disciplina" autocomplete="off">
+  </div>
+  <a class="ib" href="./instalar.html" aria-label="Como instalar o aplicativo">
+    <svg class="ic" aria-hidden="true"><use href="#i-baixar"/></svg>
+    <span class="ib-rotulo">Como instalar</span>
+  </a>
+  <button id="btn-tema" class="ib" type="button" aria-label="Alternar entre tema claro e escuro">
+    <svg class="ic ic-lua" aria-hidden="true"><use href="#i-lua"/></svg>
+    <svg class="ic ic-sol" aria-hidden="true"><use href="#i-sol"/></svg>
+  </button>
+</header>
+
+<main id="principal" tabindex="-1">
+  <div class="pagina">
+    <div id="aviso-atualizacao" class="aviso-atualizacao" role="status" aria-live="polite" hidden>
+      <div class="aviso-txt">
+        <strong>Nova versão disponível</strong>
+        <span>Há uma atualização pronta para carregar neste dispositivo.</span>
+      </div>
+      <div class="aviso-acoes">
+        <button id="btn-atualizar" class="btn primario" type="button">Atualizar</button>
+        <button id="btn-dispensar" class="btn fantasma" type="button">Depois</button>
+      </div>
+    </div>
+
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-cabeca">
+        <img class="hero-emblema" src="./assets/Medhelt_Icon.jpg" alt="Emblema do MedHeldt" width="1792" height="2016">
+        <div class="hero-texto">
+          <p class="sobre">Medicina · Início</p>
+          <h1 id="hero-titulo">MedHeldt</h1>
+          <p class="resumo">Plataformas interativas de estudo de medicina para estudar no navegador ou instalar como aplicativo e usar mesmo sem internet.</p>
+        </div>
+      </div>
+      <div class="linha-botoes">
+        <button id="btn-instalar" class="btn primario grande" type="button" hidden>
+          <svg class="ic" aria-hidden="true"><use href="#i-baixar"/></svg>
+          Instalar aplicativo
+        </button>
+        <a id="link-instalar" class="btn primario" href="./instalar.html">Como instalar no celular</a>
+      </div>
+    </section>
+
+    <section aria-label="Filtros do catálogo">
+      <div class="painel-filtros">
+        <div id="filtros-modulos" class="modulos-grupo" role="group" aria-label="Filtrar por módulo"></div>
+        <div class="barra-filtros">
+          <label class="sr-only" for="filtro-disciplina">Filtrar por disciplina</label>
+          <select id="filtro-disciplina" class="campo" aria-label="Filtrar por disciplina">
+            <option value="">Todas as disciplinas</option>
+          </select>
+          <button id="btn-novidades" class="btn fantasma" type="button" aria-pressed="false">Só novidades</button>
+        </div>
+      </div>
+      <p id="contagem-plataformas" class="status-catalogo" role="status" aria-live="polite">Carregando catálogo de plataformas...</p>
+    </section>
+
+    <div id="lista-plataformas"></div>
+
+    <div id="vazio-estado" class="vazio-caixa" hidden>
+      <p>Nenhuma plataforma corresponde aos filtros selecionados.</p>
+      <button id="btn-limpar" class="btn" type="button">Limpar filtros</button>
+    </div>
+
+    <div id="erro-estado" class="erro-caixa" hidden>
+      <p><strong>Não foi possível carregar o catálogo agora.</strong> Verifique sua conexão ou tente novamente.</p>
+      <button id="btn-recarregar" class="btn" type="button">Tentar novamente</button>
+    </div>
+
+    <footer class="nota-rodape">
+      <span>O progresso de cada plataforma fica salvo localmente neste navegador ou aplicativo.</span>
+      <span class="nota-rodape-links"><a href="./instalar.html">Guia de instalação e backup</a></span>
+    </footer>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var STORAGE_KEY = 'medheldt_inicio_v1';
+  var estado = {
+    plataformas: [],
+    modulo: '',
+    disciplina: '',
+    apenasNovidades: false,
+    busca: ''
+  };
+  var promptInstalacao = null;
+  var swRegistro = null;
+  var recarregandoPorSw = false;
+
+  function norm(s) {
+    return String(s || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .trim();
+  }
+
+  function formatarDataIso(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
+    if (!m) return '';
+    return m[3] + '/' + m[2] + '/' + m[1];
+  }
+
+  function separarDisciplinas(texto) {
+    return String(texto || '')
+      .split(',')
+      .map(function (parte) { return parte.trim(); })
+      .filter(Boolean);
+  }
+
+  function obterTemaAtual() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  }
+
+  function aplicarTema(tema, salvar) {
+    var t = tema === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', t === 'dark' ? '#0f1218' : '#f7f6f2');
+    if (salvar) {
+      try {
+        var atual = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        if (!atual || typeof atual !== 'object') atual = {};
+        atual.tema = t;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(atual));
+      } catch (e) { }
+    }
+  }
+
+  function configurarTopo() {
+    var btnTema = document.getElementById('btn-tema');
+    btnTema.addEventListener('click', function () {
+      aplicarTema(obterTemaAtual() === 'dark' ? 'light' : 'dark', true);
+    });
+
+    var btnBusca = document.getElementById('btn-busca');
+    var inputBusca = document.getElementById('busca-q');
+    btnBusca.addEventListener('click', function () {
+      var aberto = document.body.classList.toggle('com-busca');
+      btnBusca.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      if (aberto) inputBusca.focus();
+    });
+
+    inputBusca.addEventListener('input', function () {
+      estado.busca = inputBusca.value;
+      renderizarPlataformas();
+    });
+
+    inputBusca.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && inputBusca.value) {
+        inputBusca.value = '';
+        estado.busca = '';
+        renderizarPlataformas();
+      }
+    });
+  }
+
+  function construirFiltros() {
+    var modulosCont = document.getElementById('filtros-modulos');
+    var selectDisc = document.getElementById('filtro-disciplina');
+
+    var modulosUnicos = [];
+    var modulosVistos = Object.create(null);
+    var discUnicas = [];
+    var discVistas = Object.create(null);
+
+    estado.plataformas.forEach(function (p) {
+      if (p.modulo && !modulosVistos[p.modulo]) {
+        modulosVistos[p.modulo] = true;
+        modulosUnicos.push(p.modulo);
+      }
+      separarDisciplinas(p.disciplina).forEach(function (d) {
+        if (!discVistas[d]) {
+          discVistas[d] = true;
+          discUnicas.push(d);
+        }
+      });
+    });
+
+    discUnicas.sort(function (a, b) {
+      return a.localeCompare(b, 'pt-BR', { sensitivity: 'base' });
+    });
+
+    modulosCont.textContent = '';
+    function criarBotaoModulo(rotulo, valor) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn fantasma';
+      b.textContent = rotulo;
+      b.setAttribute('aria-pressed', estado.modulo === valor ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        estado.modulo = valor;
+        Array.prototype.forEach.call(modulosCont.querySelectorAll('button'), function (outro) {
+          outro.setAttribute('aria-pressed', outro === b ? 'true' : 'false');
+        });
+        renderizarPlataformas();
+      });
+      return b;
+    }
+
+    modulosCont.appendChild(criarBotaoModulo('Todos os módulos', ''));
+    modulosUnicos.forEach(function (mod) {
+      modulosCont.appendChild(criarBotaoModulo(mod, mod));
+    });
+
+    while (selectDisc.options.length > 1) {
+      selectDisc.remove(1);
+    }
+    discUnicas.forEach(function (disc) {
+      var opt = document.createElement('option');
+      opt.value = disc;
+      opt.textContent = disc;
+      selectDisc.appendChild(opt);
+    });
+  }
+
+  function criarCartao(p, indiceCor) {
+    var a = document.createElement('a');
+    a.className = 'topico-cartao cor-' + (indiceCor % 6);
+    a.href = './' + p.arquivo;
+
+    var topo = document.createElement('div');
+    topo.className = 'tc-topo';
+
+    var tit = document.createElement('span');
+    tit.className = 'tc-tit';
+    tit.textContent = p.titulo;
+    topo.appendChild(tit);
+
+    if (p.novidade) {
+      var nov = document.createElement('span');
+      nov.className = 'chip chip-novidade';
+      nov.textContent = 'Novidade';
+      topo.appendChild(nov);
+    }
+    a.appendChild(topo);
+
+    var chips = document.createElement('div');
+    chips.className = 'tc-chips';
+
+    var chipMod = document.createElement('span');
+    chipMod.className = 'chip chip-origem';
+    chipMod.textContent = p.modulo;
+    chips.appendChild(chipMod);
+
+    if (p.ano) {
+      var chipAno = document.createElement('span');
+      chipAno.className = 'chip';
+      chipAno.textContent = String(p.ano);
+      chips.appendChild(chipAno);
+    }
+    a.appendChild(chips);
+
+    if (p.disciplina) {
+      var res = document.createElement('span');
+      res.className = 'tc-res';
+      res.textContent = p.disciplina;
+      a.appendChild(res);
+    }
+
+    var info = document.createElement('div');
+    info.className = 'tc-info';
+    var adic = formatarDataIso(p.adicionadoEm);
+    var atual = formatarDataIso(p.atualizadoEm);
+    var textoDatas = [];
+    if (adic) textoDatas.push('Adicionada em ' + adic);
+    if (atual) textoDatas.push('Atualizada em ' + atual);
+    info.textContent = textoDatas.join(' · ');
+    a.appendChild(info);
+
+    return a;
+  }
+
+  function renderizarPlataformas() {
+    var cont = document.getElementById('lista-plataformas');
+    var vazio = document.getElementById('vazio-estado');
+    var contagem = document.getElementById('contagem-plataformas');
+    var q = norm(estado.busca);
+
+    var filtradas = estado.plataformas.filter(function (p) {
+      if (estado.modulo && p.modulo !== estado.modulo) return false;
+      if (estado.apenasNovidades && !p.novidade) return false;
+      if (estado.disciplina) {
+        var discs = separarDisciplinas(p.disciplina);
+        if (discs.indexOf(estado.disciplina) === -1) return false;
+      }
+      if (q) {
+        var alvo = norm([p.titulo, p.disciplina, p.modulo, p.ano, p.arquivo].join(' '));
+        if (alvo.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+
+    cont.textContent = '';
+
+    var total = estado.plataformas.length;
+    var visiveis = filtradas.length;
+    if (total === 0) {
+      contagem.textContent = 'Nenhuma plataforma publicada no catálogo.';
+    } else if (visiveis === total) {
+      contagem.textContent = 'Mostrando todas as ' + total + ' plataformas disponíveis.';
+    } else {
+      contagem.textContent = 'Mostrando ' + visiveis + ' de ' + total + ' plataformas.';
+    }
+
+    if (visiveis === 0) {
+      vazio.hidden = total === 0;
+      return;
+    }
+    vazio.hidden = true;
+
+    var grupos = [];
+    var mapaGrupos = Object.create(null);
+    filtradas.forEach(function (p) {
+      var nomeMod = p.modulo || 'Plataformas';
+      if (!mapaGrupos[nomeMod]) {
+        mapaGrupos[nomeMod] = { nome: nomeMod, itens: [] };
+        grupos.push(mapaGrupos[nomeMod]);
+      }
+      mapaGrupos[nomeMod].itens.push(p);
+    });
+
+    var indiceGlobal = 0;
+    grupos.forEach(function (grupo) {
+      var sec = document.createElement('section');
+      sec.className = 'grupo-modulo';
+
+      var h2 = document.createElement('h2');
+      h2.className = 'titulo-secao';
+      h2.textContent = grupo.nome + ' ';
+
+      var spanCont = document.createElement('span');
+      spanCont.className = 'titulo-secao-cont';
+      spanCont.textContent = grupo.itens.length === 1
+        ? '1 plataforma'
+        : grupo.itens.length + ' plataformas';
+      h2.appendChild(spanCont);
+      sec.appendChild(h2);
+
+      var grade = document.createElement('div');
+      grade.className = 'grade-topicos';
+      grupo.itens.forEach(function (p) {
+        grade.appendChild(criarCartao(p, indiceGlobal++));
+      });
+      sec.appendChild(grade);
+      cont.appendChild(sec);
+    });
+  }
+
+  function limparFiltros() {
+    estado.modulo = '';
+    estado.disciplina = '';
+    estado.apenasNovidades = false;
+    estado.busca = '';
+    document.getElementById('busca-q').value = '';
+    document.getElementById('filtro-disciplina').value = '';
+    document.getElementById('btn-novidades').setAttribute('aria-pressed', 'false');
+    var modulosCont = document.getElementById('filtros-modulos');
+    Array.prototype.forEach.call(modulosCont.querySelectorAll('button'), function (b, idx) {
+      b.setAttribute('aria-pressed', idx === 0 ? 'true' : 'false');
+    });
+    renderizarPlataformas();
+  }
+
+  async function carregarCatalogo() {
+    var erroBox = document.getElementById('erro-estado');
+    erroBox.hidden = true;
+    try {
+      var res = await fetch('./catalogo.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      var dados = await res.json();
+      estado.plataformas = Array.isArray(dados.plataformas) ? dados.plataformas : [];
+      construirFiltros();
+      renderizarPlataformas();
+    } catch (e) {
+      document.getElementById('contagem-plataformas').textContent = 'Erro ao carregar o catálogo.';
+      erroBox.hidden = false;
+    }
+  }
+
+  function mostrarAvisoAtualizacao() {
+    var aviso = document.getElementById('aviso-atualizacao');
+    aviso.hidden = false;
+  }
+
+  function configurarInstalacao() {
+    var btnInstalar = document.getElementById('btn-instalar');
+    var linkInstalar = document.getElementById('link-instalar');
+
+    window.addEventListener('beforeinstallprompt', function (ev) {
+      ev.preventDefault();
+      promptInstalacao = ev;
+      btnInstalar.hidden = false;
+      linkInstalar.classList.remove('primario');
+      linkInstalar.classList.add('fantasma');
+    });
+
+    btnInstalar.addEventListener('click', async function () {
+      if (!promptInstalacao) return;
+      btnInstalar.disabled = true;
+      try {
+        await promptInstalacao.prompt();
+        await promptInstalacao.userChoice;
+      } catch (e) { }
+      promptInstalacao = null;
+      btnInstalar.disabled = false;
+      btnInstalar.hidden = true;
+      linkInstalar.classList.remove('fantasma');
+      linkInstalar.classList.add('primario');
+    });
+
+    window.addEventListener('appinstalled', function () {
+      promptInstalacao = null;
+      btnInstalar.hidden = true;
+      linkInstalar.classList.remove('fantasma');
+      linkInstalar.classList.add('primario');
+    });
+  }
+
+  function configurarServiceWorker() {
+    var btnAtualizar = document.getElementById('btn-atualizar');
+    var btnDispensar = document.getElementById('btn-dispensar');
+    var aviso = document.getElementById('aviso-atualizacao');
+    const tinhaControlador = Boolean('serviceWorker' in navigator && navigator.serviceWorker.controller);
+    let aguardandoRecargaAtualizacao = false;
+
+    btnDispensar.addEventListener('click', function () {
+      aviso.hidden = true;
+      if (navigator.serviceWorker && navigator.serviceWorker.controller) {
+        navigator.serviceWorker.controller.postMessage({ type: 'CONFIRMAR_ATUALIZACAO' });
+      }
+    });
+
+    btnAtualizar.addEventListener('click', function () {
+      aguardandoRecargaAtualizacao = true;
+      if (navigator.serviceWorker && navigator.serviceWorker.controller) {
+        navigator.serviceWorker.controller.postMessage({ type: 'CONFIRMAR_ATUALIZACAO' });
+      }
+      if (swRegistro && swRegistro.waiting) {
+        swRegistro.waiting.postMessage({ type: 'SKIP_WAITING' });
+      } else {
+        window.location.reload();
+      }
+    });
+
+    if (!('serviceWorker' in navigator)) return;
+
+    navigator.serviceWorker.addEventListener('message', function (ev) {
+      if (ev.data && ev.data.type === 'NOVA_VERSAO') {
+        mostrarAvisoAtualizacao();
+      }
+    });
+
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (recarregandoPorSw) return;
+      if (!tinhaControlador && !aguardandoRecargaAtualizacao) return;
+      recarregandoPorSw = true;
+      window.location.reload();
+    });
+
+    navigator.serviceWorker.register('./sw.js', {
+      scope: './',
+      updateViaCache: 'none'
+    }).then(function (reg) {
+      swRegistro = reg;
+      if (reg.waiting) {
+        mostrarAvisoAtualizacao();
+      }
+      reg.addEventListener('updatefound', function () {
+        var novo = reg.installing;
+        if (!novo) return;
+        novo.addEventListener('statechange', function () {
+          if (novo.state === 'installed' && navigator.serviceWorker.controller) {
+            mostrarAvisoAtualizacao();
+          }
+        });
+      });
+      if (navigator.serviceWorker.controller) {
+        navigator.serviceWorker.controller.postMessage({ type: 'CLIENTE_PRONTO' });
+      }
+      reg.update().catch(function () { });
+    }).catch(function () { });
+  }
+
+  configurarTopo();
+  configurarInstalacao();
+  configurarServiceWorker();
+
+  document.getElementById('filtro-disciplina').addEventListener('change', function (ev) {
+    estado.disciplina = ev.target.value;
+    renderizarPlataformas();
+  });
+
+  document.getElementById('btn-novidades').addEventListener('click', function (ev) {
+    estado.apenasNovidades = !estado.apenasNovidades;
+    ev.currentTarget.setAttribute('aria-pressed', estado.apenasNovidades ? 'true' : 'false');
+    renderizarPlataformas();
+  });
+
+  document.getElementById('btn-limpar').addEventListener('click', limparFiltros);
+  document.getElementById('btn-recarregar').addEventListener('click', carregarCatalogo);
+
+  carregarCatalogo();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "geradoEm": "2026-12-04T00:50:13Z",
+  "diasNovidade": 14,
+  "plataformas": [
+    {
+      "arquivo": "Genetica_P3.html",
+      "titulo": "Genética Humana — Prova 3",
+      "modulo": "Segundo Ano",
+      "disciplina": "Genética Humana",
+      "ano": 2026,
+      "adicionadoEm": "2026-12-03T21:12:00-03:00",
+      "atualizadoEm": "2026-12-03T21:12:00-03:00",
+      "novidade": true
+    },
+    {
+      "arquivo": "Microbio_P1.html",
+      "titulo": "Microbiologia Médica — Prova 1",
+      "modulo": "Segundo Ano",
+      "disciplina": "Microbiologia",
+      "ano": 2026,
+      "adicionadoEm": "2026-11-25T21:36:15-03:00",
+      "atualizadoEm": "2026-12-03T21:12:00-03:00",
+      "novidade": true
+    },
+    {
+      "arquivo": "Micro_P2.html",
+      "titulo": "Microbiologia Médica — Prova 2",
+      "modulo": "Segundo Ano",
+      "disciplina": "Microbiologia",
+      "ano": 2026,
+      "adicionadoEm": "2026-11-26T09:41:17-03:00",
+      "atualizadoEm": "2026-11-29T17:43:41-03:00",
+      "novidade": true
+    },
+    {
+      "arquivo": "Historia_da_Med_P2.html",
+      "titulo": "História da Medicina — Revisão para a Prova 2",
+      "modulo": "Segundo Ano",
+      "disciplina": "História da Medicina",
+      "ano": 2026,
+      "adicionadoEm": "2026-11-27T11:23:20-03:00",
+      "atualizadoEm": "2026-11-27T11:23:20-03:00",
+      "novidade": true
+    },
+    {
+      "arquivo": "Cardio.html",
+      "titulo": "CardioElectro — Eletrofisiologia, Ciclo Cardíaco e Eletrocardiograma",
+      "modulo": "Segundo Ano",
+      "disciplina": "Fisiologia, Biofísica",
+      "ano": 2026,
+      "adicionadoEm": "2026-11-26T10:05:23-03:00",
+      "atualizadoEm": "2026-11-26T10:05:23-03:00",
+      "novidade": true
+    }
+  ]
+}
