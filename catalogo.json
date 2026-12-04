@@ -1,7 +1,17 @@
 {
-  "geradoEm": "2026-12-04T01:38:28Z",
+  "geradoEm": "2026-12-04T04:40:03Z",
   "diasNovidade": 14,
   "plataformas": [
+    {
+      "arquivo": "Semiologia_Pratica.html",
+      "titulo": "Prova Prática de Semiologia — Segundo Semestre",
+      "modulo": "Segundo Ano",
+      "disciplina": "Semiologia",
+      "ano": 2026,
+      "adicionadoEm": "2026-12-04T01:34:05-03:00",
+      "atualizadoEm": "2026-12-04T01:34:05-03:00",
+      "novidade": true
+    },
     {
       "arquivo": "Genetica_P3.html",
       "titulo": "Genética Humana — Prova 3",
