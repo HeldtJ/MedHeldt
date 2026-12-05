@@ -48,6 +48,14 @@
       "disciplina": "Semiologia",
       "ano": 2026,
       "publicar": true
+    },
+    {
+      "arquivo": "Semio_Teorica_2Sem.html",
+      "título": "Prova Teórica de Semiologia — Segundo Semestre",
+      "módulo": "Segundo Ano",
+      "disciplina": "Semiologia",
+      "ano": 2026,
+      "publicar": true
     }
   ]
 }

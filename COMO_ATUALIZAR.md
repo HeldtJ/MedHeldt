@@ -54,7 +54,9 @@ No topo de `plataformas.json`, o campo `"diasNovidade"` define por quantos dias 
 
 ## 3. Como gerar o `catalogo.json`
 
-No terminal, a partir da raiz do repositório, execute:
+**Jeito mais fácil (clique duplo no Windows):** dê clique duplo em `tools\ATUALIZAR_CATALOGO.bat`. A janela mostrará claramente `[OK]` ou qualquer `[ERRO]` antes de fechar.
+
+Ou, se preferir pelo terminal (funciona a partir de qualquer pasta):
 
 ```bash
 python tools/atualizar_catalogo.py

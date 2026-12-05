@@ -218,7 +218,12 @@ def main() -> int:
     args = parser.parse_args()
 
     cwd = Path.cwd()
+    script_repo_root = Path(__file__).resolve().parent.parent
     entrada_path = (cwd / args.entrada).resolve()
+    if not entrada_path.is_file():
+        fallback_entrada = (script_repo_root / args.entrada).resolve()
+        if fallback_entrada.is_file():
+            entrada_path = fallback_entrada
 
     if not entrada_path.is_file():
         print(f"[ERRO] Arquivo de entrada não encontrado: {entrada_path}", file=sys.stderr)

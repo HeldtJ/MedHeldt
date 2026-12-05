@@ -1,7 +1,17 @@
 {
-  "geradoEm": "2026-12-04T04:40:03Z",
+  "geradoEm": "2026-12-05T20:41:19Z",
   "diasNovidade": 14,
   "plataformas": [
+    {
+      "arquivo": "Semio_Teorica_2Sem.html",
+      "titulo": "Prova Teórica de Semiologia — Segundo Semestre",
+      "modulo": "Segundo Ano",
+      "disciplina": "Semiologia",
+      "ano": 2026,
+      "adicionadoEm": "2026-12-05T17:41:11-03:00",
+      "atualizadoEm": "2026-12-05T17:41:11-03:00",
+      "novidade": true
+    },
     {
       "arquivo": "Semiologia_Pratica.html",
       "titulo": "Prova Prática de Semiologia — Segundo Semestre",
@@ -9,7 +19,7 @@
       "disciplina": "Semiologia",
       "ano": 2026,
       "adicionadoEm": "2026-12-04T01:34:05-03:00",
-      "atualizadoEm": "2026-12-04T01:34:05-03:00",
+      "atualizadoEm": "2026-12-04T10:36:20-03:00",
       "novidade": true
     },
     {
@@ -19,27 +29,7 @@
       "disciplina": "Genética Humana",
       "ano": 2026,
       "adicionadoEm": "2026-12-03T21:12:00-03:00",
-      "atualizadoEm": "2026-12-03T21:12:00-03:00",
-      "novidade": true
-    },
-    {
-      "arquivo": "Microbio_P1.html",
-      "titulo": "Microbiologia Médica — Prova 1",
-      "modulo": "Segundo Ano",
-      "disciplina": "Microbiologia",
-      "ano": 2026,
-      "adicionadoEm": "2026-11-25T21:36:15-03:00",
-      "atualizadoEm": "2026-12-03T21:12:00-03:00",
-      "novidade": true
-    },
-    {
-      "arquivo": "Micro_P2.html",
-      "titulo": "Microbiologia Médica — Prova 2",
-      "modulo": "Segundo Ano",
-      "disciplina": "Microbiologia",
-      "ano": 2026,
-      "adicionadoEm": "2026-11-26T09:41:17-03:00",
-      "atualizadoEm": "2026-11-29T17:43:41-03:00",
+      "atualizadoEm": "2026-12-04T10:36:20-03:00",
       "novidade": true
     },
     {
@@ -49,7 +39,7 @@
       "disciplina": "História da Medicina",
       "ano": 2026,
       "adicionadoEm": "2026-11-27T11:23:20-03:00",
-      "atualizadoEm": "2026-11-27T11:23:20-03:00",
+      "atualizadoEm": "2026-12-04T10:36:20-03:00",
       "novidade": true
     },
     {
@@ -59,7 +49,27 @@
       "disciplina": "Fisiologia, Biofísica",
       "ano": 2026,
       "adicionadoEm": "2026-11-26T10:05:23-03:00",
-      "atualizadoEm": "2026-11-26T10:05:23-03:00",
+      "atualizadoEm": "2026-12-04T10:36:20-03:00",
+      "novidade": true
+    },
+    {
+      "arquivo": "Micro_P2.html",
+      "titulo": "Microbiologia Médica — Prova 2",
+      "modulo": "Segundo Ano",
+      "disciplina": "Microbiologia",
+      "ano": 2026,
+      "adicionadoEm": "2026-11-26T09:41:17-03:00",
+      "atualizadoEm": "2026-12-04T10:36:20-03:00",
+      "novidade": true
+    },
+    {
+      "arquivo": "Microbio_P1.html",
+      "titulo": "Microbiologia Médica — Prova 1",
+      "modulo": "Segundo Ano",
+      "disciplina": "Microbiologia",
+      "ano": 2026,
+      "adicionadoEm": "2026-11-25T21:36:15-03:00",
+      "atualizadoEm": "2026-12-04T10:36:20-03:00",
       "novidade": true
     }
   ]
