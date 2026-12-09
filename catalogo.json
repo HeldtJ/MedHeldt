@@ -1,17 +1,7 @@
 {
-  "geradoEm": "2026-12-07T15:15:08Z",
+  "geradoEm": "2026-12-09T17:14:47Z",
   "diasNovidade": 14,
   "plataformas": [
-    {
-      "arquivo": "Farmaco_P3.html",
-      "titulo": "Farmacologia Geral — Prova 3",
-      "modulo": "Segundo Ano",
-      "disciplina": "Farmacologia",
-      "ano": 2026,
-      "adicionadoEm": "2026-12-06T21:41:42-03:00",
-      "atualizadoEm": "2026-12-06T21:41:42-03:00",
-      "novidade": true
-    },
     {
       "arquivo": "Semio_Teorica_2Sem.html",
       "titulo": "Prova Teórica de Semiologia — Segundo Semestre",
@@ -19,7 +9,17 @@
       "disciplina": "Semiologia",
       "ano": 2026,
       "adicionadoEm": "2026-12-05T17:43:47-03:00",
-      "atualizadoEm": "2026-12-05T17:43:47-03:00",
+      "atualizadoEm": "2026-12-09T14:14:46-03:00",
+      "novidade": true
+    },
+    {
+      "arquivo": "Farmaco_P3.html",
+      "titulo": "Farmacologia Geral — Prova 3",
+      "modulo": "Segundo Ano",
+      "disciplina": "Farmacologia",
+      "ano": 2026,
+      "adicionadoEm": "2026-12-06T21:41:42-03:00",
+      "atualizadoEm": "2026-12-07T12:15:19-03:00",
       "novidade": true
     },
     {
